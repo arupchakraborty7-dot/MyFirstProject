@@ -1,0 +1,2 @@
+Hi Welcome to Git
+This is Sample text file for Git training project.
