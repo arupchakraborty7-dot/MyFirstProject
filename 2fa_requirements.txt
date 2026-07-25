@@ -1,0 +1,3 @@
+Configure 2fa for login process.
+Authenticator
+Email OTP
